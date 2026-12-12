@@ -1,0 +1,65 @@
+{
+  "meter_id": "AES-MTR-2026-09",
+  "tariff_mode": "two_zone",
+  "day_tariff_rub_kwh": 6.4,
+  "night_tariff_rub_kwh": 2.85,
+  "day_hours": [
+    "07:00",
+    "23:00"
+  ],
+  "night_hours": [
+    "23:00",
+    "07:00"
+  ],
+  "monthly_limit_kwh": 420.0,
+  "devices": [
+    {
+      "device_id": "DEV-01",
+      "name": "Электрокотёл / Водонагреватель",
+      "zone": "Котельная / Санузел",
+      "rated_kw": 2.4,
+      "standby_w": 5.0,
+      "shiftable": true
+    },
+    {
+      "device_id": "DEV-02",
+      "name": "Сплит-система / Кондиционер",
+      "zone": "Гостиная / Офис",
+      "rated_kw": 1.6,
+      "standby_w": 3.5,
+      "shiftable": true
+    },
+    {
+      "device_id": "DEV-03",
+      "name": "Стиральная / Посудомоечная машина",
+      "zone": "Кухня / Хоззона",
+      "rated_kw": 2.1,
+      "standby_w": 2.0,
+      "shiftable": true
+    },
+    {
+      "device_id": "DEV-04",
+      "name": "Холодильник",
+      "zone": "Кухня",
+      "rated_kw": 0.25,
+      "standby_w": 85.0,
+      "shiftable": false
+    },
+    {
+      "device_id": "DEV-05",
+      "name": "Рабочее место (ПК + 2 монитора)",
+      "zone": "Кабинет / Рабочая зона",
+      "rated_kw": 0.45,
+      "standby_w": 18.0,
+      "shiftable": false
+    },
+    {
+      "device_id": "DEV-06",
+      "name": "Освещение и бытовая мелочь",
+      "zone": "Все зоны",
+      "rated_kw": 0.35,
+      "standby_w": 12.0,
+      "shiftable": false
+    }
+  ]
+}
